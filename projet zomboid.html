@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Zomboid - O Fim Começou</title>
+
+<style>
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+
+  body{
+    font-family:'Segoe UI',sans-serif;
+    background:#0b1117 url("https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1739309087") no-repeat center center fixed;
+    background-size:cover;
+    color:#d0d6e0;
+    overflow-x:hidden;
+    animation:fadeIn 2s ease-in;
+  }
+
+  @keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+  }
+
+  header{
+    text-align:center;
+    padding:50px 20px;
+    background:rgba(10,15,20,0.8);
+    border-bottom:2px solid #3a4a5a;
+    box-shadow:0 0 25px rgba(30,40,50,0.6);
+  }
+
+  header h1{
+    color:#8bb3d9;
+    font-size:3em;
+    text-shadow:0 0 15px #4a6a8a;
+  }
+
+  nav{
+    background:rgba(15,20,25,0.9);
+    display:flex;
+    justify-content:center;
+    padding:12px 0;
+    border-bottom:1px solid #3a4a5a;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(5px);
+  }
+
+  nav a{
+    color:#c5d3e0;
+    text-decoration:none;
+    margin:0 25px;
+    font-weight:bold;
+    font-size:1.1em;
+    transition:0.3s;
+  }
+
+  nav a:hover{
+    color:#8bb3d9;
+    text-shadow:0 0 10px #8bb3d9;
+  }
+
+  section{
+    max-width:1000px;
+    margin:60px auto;
+    padding:40px;
+    background:rgba(15,20,25,0.9);
+    border:2px solid #3a4a5a;
+    border-radius:12px;
+    box-shadow:0 0 40px rgba(10,20,30,0.6);
+    transition:0.4s;
+    font-size:1.2em;
+    line-height:1.9;
+  }
+
+  section:hover{
+    transform:scale(1.02);
+    box-shadow:0 0 60px rgba(80,110,130,0.8);
+  }
+
+  h2{
+    color:#8bb3d9;
+    margin-bottom:20px;
+    text-shadow:0 0 8px #4a6a8a;
+    font-size:2em;
+  }
+
+  p{
+    margin-bottom:18px;
+  }
+
+  ul{
+    margin-left:30px;
+    margin-bottom:20px;
+  }
+
+  li{
+    margin-bottom:10px;
+  }
+
+  .image-container{
+    text-align:center;
+    margin:30px 0;
+  }
+
+  img{
+    width:85%;
+    max-width:900px;
+    border-radius:10px;
+    box-shadow:0 0 40px rgba(50,80,100,0.8);
+    transition:transform 0.5s;
+  }
+
+  img:hover{
+    transform:scale(1.05);
+  }
+
+  footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(10,15,20,0.9);
+    border-top:2px solid #3a4a5a;
+    font-size:1em;
+    color:#9fb6c9;
+  }
+
+  button{
+    background:#3a4a5a;
+    color:#d0d6e0;
+    padding:12px 24px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 0 10px rgba(70,100,130,0.6);
+  }
+
+  button:hover{
+    background:#5b7a9c;
+    color:white;
+    box-shadow:0 0 20px rgba(140,180,220,0.9);
+  }
+
+  #topBtn{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    background:#5b7a9c;
+    color:white;
+    padding:14px 18px;
+    border-radius:50%;
+    font-size:20px;
+    cursor:pointer;
+    display:none;
+    box-shadow:0 0 20px rgba(100,140,180,0.8);
+  }
+
+  #topBtn:hover{
+    background:#8bb3d9;
+  }
+</style>
+</head>
+
+<body>
+<header>
+  <h1>Project Zomboid - O Fim Começou</h1>
+</header>
+
+<nav>
+  <a href="#historia">História</a>
+  <a href="#mapas">Mapas e Cidades</a>
+  <a href="#personagem">Personagem</a>
+  <a href="#mecanicas">Mecânicas</a>
+  <a href="#doencas">Doenças</a>
+  <a href="#sobrevivencia">Dicas</a>
+</nav>
+
+<section id="historia">
+  <h2>História do Jogo</h2>
+  <p>
+    <strong>Project Zomboid</strong> é um jogo de sobrevivência isométrico ambientado em um mundo devastado por um apocalipse zumbi.
+    Criado pela <em>The Indie Stone</em>, o jogo começou como um projeto independente em 2011 e evoluiu para um dos simuladores de sobrevivência mais completos já criados.
+  </p>
+  <p>
+    O enredo se passa em <strong>Knox County</strong>, uma região fictícia do Kentucky (EUA),
+    onde uma misteriosa infecção se espalhou rapidamente, transformando a população em mortos-vivos famintos.
+    O governo isola a área — e todos os que ficaram dentro devem lutar para sobreviver, sozinhos ou com outros sobreviventes.
+  </p>
+  <p>
+    O jogo não tem um final definido: seu objetivo é apenas um — **viver o máximo possível**.  
+    Nenhum herói virá te salvar, nenhuma cura será descoberta.  
+    Cada decisão errada pode ser a última.
+  </p>
+  <div class="image-container">
+    <img src="https://images.gog-statics.com/756e29173677fafc8dd206623f74582a076b17d2dce1021d093c658d43cd4b73_product_card_v2_mobile_slider_639.jpg" alt="Project Zomboid Gameplay">
+  </div>
+</section>
+
+<section id="mapas">
+  <h2>Mapas e Cidades</h2>
+  <p>
+    O mapa de Project Zomboid é **massivo, contínuo e totalmente explorável**.
+    Ele recria com detalhes várias cidades inspiradas em locais reais do Kentucky:
+  </p>
+  <ul>
+    <li><strong>Muldraugh</strong> — uma cidade industrial com ruas largas e casas simples.</li>
+    <li><strong>West Point</strong> — área urbana densa, cheia de zumbis e bons saques.</li>
+    <li><strong>Rosewood</strong> — pacata e arborizada, com delegacia e prisão próxima.</li>
+    <li><strong>Riverside</strong> — moderna, com mansões e prédios comerciais.</li>
+    <li><strong>Louisville</strong> — a maior cidade do jogo, um verdadeiro pesadelo urbano tomado por hordas.</li>
+  </ul>
+  <p>
+    Cada cidade tem histórias, segredos e locais únicos.  
+    As estradas e florestas conectam os mapas, permitindo longas viagens — se você tiver combustível e coragem.
+  </p>
+</section>
+
+<section id="personagem">
+  <h2>Criação do Personagem</h2>
+  <p>
+    Antes de começar, você cria seu sobrevivente escolhendo:
+  </p>
+  <ul>
+    <li><strong>Profissão</strong> — policial, bombeiro, enfermeiro, lenhador, mecânico, cozinheiro e muito mais.</li>
+    <li><strong>Traços</strong> — vantagens (Corajoso, Cozinheiro, Atleta) e desvantagens (Fumante, Sonolento, Claustrofóbico).</li>
+    <li><strong>Atributos</strong> — força, resistência, velocidade, furtividade e precisão.</li>
+  </ul>
+  <p>
+    Cada escolha altera profundamente sua jogabilidade.  
+    Nenhum personagem é perfeito — e cada um conta uma história diferente sobre como o mundo acabou.
+  </p>
+</section>
+
+<section id="mecanicas">
+  <h2>Mecânicas e Sistema de Jogo</h2>
+  <p>
+    Project Zomboid é conhecido por sua **profundidade realista**.  
+    O jogo simula quase todos os aspectos da vida e da morte:
+  </p>
+  <ul>
+    <li>🧱 Construção e fortificação de abrigos.</li>
+    <li>🥫 Coleta, cozimento e conservação de alimentos.</li>
+    <li>🩹 Ferimentos realistas com curativos, suturas e infecções.</li>
+    <li>🧠 Habilidades que melhoram com uso (cozinhar, carpintaria, mecânica, costura, eletrônica, etc.).</li>
+    <li>🚗 Veículos funcionais com combustível, reparos e peças intercambiáveis.</li>
+    <li>🌧️ Clima dinâmico e estações do ano — frio e calor afetam sua sobrevivência.</li>
+    <li>💀 Mortes permanentes: quando morre, seu personagem desaparece para sempre.</li>
+  </ul>
+  <p>
+    O sistema de som também é essencial — barulhos atraem zumbis, e até quebrar uma janela pode ser o seu fim.
+  </p>
+</section>
+
+<section id="doencas">
+  <h2>Doenças e Infecção</h2>
+  <p>
+    Em Zomboid, a morte pode vir de muitas formas:
+  </p>
+  <ul>
+    <li>🧟 Infecção zumbi (por mordida ou arranhão contaminado).</li>
+    <li>🤒 Febre, infecção bacteriana ou viral.</li>
+    <li>🥶 Hipotermia ou insolação.</li>
+    <li>🍄 Intoxicação alimentar e desidratação.</li>
+    <li>🩸 Perda de sangue, fraturas e desnutrição.</li>
+  </ul>
+  <p>
+    A infecção zumbi é **inevitável**: uma vez mordido, você pode apenas atrasar o inevitável.  
+    O corpo enfraquece, a febre aumenta, e lentamente... você se transforma.
+  </p>
+</section>
+
+<section id="sobrevivencia">
+  <h2>Dicas de Sobrevivência</h2>
+  <ul>
+    <li>🔦 Evite sair à noite — zumbis enxergam melhor no escuro que você.</li>
+    <li>🏠 Barricadas e fortificações salvam vidas.</li>
+    <li>🥫 Estoque comida e água antes do colapso elétrico.</li>
+    <li>🧭 Aprenda a se orientar sem GPS ou energia.</li>
+    <li>🚗 Um carro é ouro — mas barulhento.</li>
+    <li>🪚 Quanto mais habilidades você treinar, mais chances de sobreviver.</li>
+  </ul>
+  <p>
+    Lembre-se: em Project Zomboid, não se trata de vencer.  
+    Trata-se de **como você morre**.
+  </p>
+</section>
+
+<footer>
+  © 2025 - Feito por Fãs de Project Zomboid | “Este é o jeito que você morreu.”
+</footer>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const topBtn=document.getElementById("topBtn");
+  window.onscroll=function(){
+    if(document.body.scrollTop>200||document.documentElement.scrollTop>200){
+      topBtn.style.display="block";
+    }else{
+      topBtn.style.display="none";
+    }
+  };
+</script>
+</body>
+</html>
